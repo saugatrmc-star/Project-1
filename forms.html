@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lets learn form.</title>
+</head>
+<body>
+    <h1>Using forms to submit see form.</h1>
+    <form action="post">
+        <div>
+            <label for="text">Name:</label>
+            <input type="text" name="username" id="username" placeholder="Enter your username" autofocus><br>
+            <label for="number">Phone number:</label>
+            <input type="number" name="number" id="number" placeholder="Enter your phone number.">
+        </div>
+        <div>
+            <input type="radio" name="gender" id="Male" value="Male">
+            <label for="Male">Male</label>
+            <input type="radio" name="gender" id="Female" value="Female">
+            <label for="Female">Female</label>
+        </div>
+        <div>
+            <input type="checkbox" name="havepassed" id="check" value="yes">
+            <label for="check">Do you have passed see.</label>
+        </div>
+        <div>
+            <label for="comment">Enter about your hobby.</label>
+            <br>
+            <textarea name="comment" id="comment" rows="5" cols="40">Enter your hobby.</textarea>
+        </div>
+        <div>
+            <label for="age">What is your age?</label>
+            <select name="age" id="age">
+                <option value="14">14</option>
+                <option value="15">15</option>
+                <option value="16">16</option>
+                <option value="17">17</option>
+            </select>
+        </div>
+    </form>
+</body>
+</html>
